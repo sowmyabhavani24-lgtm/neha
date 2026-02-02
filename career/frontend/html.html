@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Career Recommendation App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Career Path Finder</h1>
+
+    <label>Education Level</label>
+    <select id="education">
+      <option value="">Select</option>
+      <option value="school">School</option>
+      <option value="diploma">Diploma</option>
+      <option value="undergraduate">Undergraduate</option>
+      <option value="postgraduate">Postgraduate</option>
+    </select>
+
+    <label>Interests</label>
+    <select id="interest">
+      <option value="">Select</option>
+      <option value="technology">Technology</option>
+      <option value="design">Design</option>
+      <option value="management">Management</option>
+      <option value="health">Health</option>
+    </select>
+
+    <label>Skills</label>
+    <select id="skill">
+      <option value="">Select</option>
+      <option value="coding">Coding</option>
+      <option value="communication">Communication</option>
+      <option value="creativity">Creativity</option>
+      <option value="analysis">Analysis</option>
+    </select>
+
+    <label>Preferred Industry</label>
+    <select id="industry">
+      <option value="">Select</option>
+      <option value="it">IT</option>
+      <option value="healthcare">Healthcare</option>
+      <option value="business">Business</option>
+      <option value="media">Media</option>
+    </select>
+
+    <button onclick="getCareerRecommendations()">Get Recommendations</button>
+
+    <div id="results"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
